@@ -1,0 +1,49 @@
+Classe Endereco
+Atributos:
+* _rua : string
+* _cidade : string
+* _estado : string
+* _pais : string
+
+Comportamentos:
+* MoraNosEUA() : bool
+* EnderecoCompleto() : string
+
+----------------------------------
+
+Classe Cliente
+Atributos:
+* _nome : string
+* _endereco : Endereco
+
+Comportamentos:
+* GetNome() : string
+* GetEndereco() : Endereco
+* MoraNosEUA() : bool
+
+--------------------------------------
+
+Classe Produto
+Atributos:
+* _nomeProduto : string
+* _id : string
+* _precoPorUnidade : int
+* _quantidade : int
+
+Comportamentos:
+* PrecoPorQuantidade() : int
+* GetNomeProduto() : string
+* GetId() : string
+
+----------------------------------------
+
+Classe Pedido
+Atributos:
+* _produtos : List<Produto>
+* _cliente : Cliente
+
+Comportamentos:
+* EtiquetaEmbalagem() : string
+* EtiquetaDeEnvio() : string
+* TotalDoPedido() : int
+* AdicionarProduto(Produto produto) : void

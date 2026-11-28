@@ -1,0 +1,19 @@
+Classe: Comentario
+Atributos:
+* _usuario : string
+* _texto : string
+
+Comportamentos:
+* nenhum 
+
+-------------------------------------
+
+Classe: Video
+Atributos:
+* _titulo : string
+* _autor : string
+* _duracao : int
+* _comentarios : List<Comentario>
+
+Comportamentos:
+* NumeroDeComentarios() : int
