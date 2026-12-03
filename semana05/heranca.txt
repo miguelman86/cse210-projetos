@@ -1,0 +1,55 @@
+O que é Herança?
+Herança é quando uma classe filha herda os atributos e métodos de uma classe pai, sem precisar digita-los.
+
+Benefício da Herança
+Um dos principais benefícios da herança é a reutilização de código e a facilidade de manutenção. 
+Em vez de duplicar atributos comuns (como titular, saldo, id ou data) e métodos compartilhados em várias classes, 
+eles são centralizados na classe base. Se precisamos corrigir um bug ou ajustar uma regra comum, alteramos em apenas 
+um lugar e todas as classes filhas se beneficiam.
+
+Aplicação de Herança
+Uma aplicação prática muito comum é em sistemas financeiros ou contábeis (como diferentes tipos de contas ou lançamentos). 
+Por exemplo, uma classe base Conta pode definir titular, saldo, depositar() e sacar(), enquanto subclasses como ContaCorrente 
+e ContaPoupanca herdam essas funcionalidades e adicionam ou adaptam comportamentos específicos (como limite de cheque especial 
+ou rendimento de juros).
+
+Exemplo:
+// Classe base: tem o que é comum a todas
+public class Atividade
+{
+    protected int _duracao;
+
+    public void ExibirMensagemInicial()
+    {
+        // mostra nome, descrição e pergunta a duração
+    }
+
+    public void ExibirMensagemFinal()
+    {
+        // mostra "Você fez um bom trabalho!"
+    }
+}
+
+// Classe filha: herda da base com o ":"
+public class AtividadeDeRespiracao : Atividade
+{
+    public AtividadeDeRespiracao()
+        : base(
+            "Atividade de Respiração",
+            "Esta atividade ajudará você a relaxar..."
+        )
+    {
+    }
+
+    public void Executar()
+    {
+        ExibirMensagemInicial(); // método herdado da base
+
+        // aqui vai o Inspire... / Expire...
+
+        ExibirMensagemFinal(); // método herdado da base
+    }
+}
+
+No exemplo a classe filha não criou ExibirMensagemInicial() nem ExibirMensagemFinal(). Ela só chamou, porque herdou.
+
