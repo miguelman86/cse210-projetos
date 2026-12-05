@@ -1,0 +1,22 @@
+O que é polimorfismo?
+Polimorfismo é a capacidade de assumir muitas formas. Em programação é mostrado 
+quando uma linha de código pode ter comportamento diferente dependendo do contexto.
+
+Beneficio de polimorfismo
+um beneficio é reducir o acoplamento e simplificar o codigo cliente.
+
+Aplicação do Polimorfismo
+Uma aplicação clássica do polimorfismo é em lista de metas (_metas) onde cada item 
+pode ser uma meta simples, eterna, de lista de tarefas ou negativa. Ao listar os detalhes, 
+registrar um evento ou serializar para arquivo, o programa invoca o mesmo método de 
+interface/classe base (ObterDetalhesEmTexto(), RegistrarEvento(), ObterRepresentacaoEmTexto()) 
+e o runtime executa a lógica específica do objeto real em memória.
+
+Exemplo
+No GerenciadorDeMetas.cs, a lista _metas armazena instâncias de diferentes subclasses de Meta 
+e chama o método polimórfico ObterDetalhesEmTexto() para cada elemento:   
+
+for (int i = 0; i < _metas.Count; i++)
+{
+    Console.WriteLine($"  {i + 1}. {_metas[i].ObterDetalhesEmTexto()}");
+}
